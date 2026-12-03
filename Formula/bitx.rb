@@ -2,28 +2,28 @@
 class Bitx < Formula
   desc "Native Bit CLI: software units, their APIs and dependents, in your Git repos"
   homepage "https://github.com/Cocycles/bitx"
-  version "0.1.0-alpha.15"
+  version "0.1.0-alpha.16"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.15/bitx-0.1.0-alpha.15-aarch64-apple-darwin.tar.gz"
-      sha256 "9fc450e73a04b279956651b3fec7ebcdc962b00f45ab24e719e98d41b264e5b1"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.16/bitx-0.1.0-alpha.16-aarch64-apple-darwin.tar.gz"
+      sha256 "a54f002f0847715a84b95c10eac3bff3392db0e8f63b866ba7f95e5f6ba62439"
     end
     on_intel do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.15/bitx-0.1.0-alpha.15-x86_64-apple-darwin.tar.gz"
-      sha256 "a643333af229a5ef6884806eb1b1b63486f0c9650102ecba631c04ce68deb549"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.16/bitx-0.1.0-alpha.16-x86_64-apple-darwin.tar.gz"
+      sha256 "d945ae30e6f1e25566a0a8b4250a0e084692dd6e55c9ece97850a116b74c0779"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.15/bitx-0.1.0-alpha.15-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "7151bcb0c0dc6e29bebaa2b698f458656dcf86d841b2ed0c996157afbffcfc33"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.16/bitx-0.1.0-alpha.16-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "e083e7defa3b4424efb943b4b30552b560bbe80d80dbd54f862fb25b955ae6b6"
     end
     on_intel do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.15/bitx-0.1.0-alpha.15-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "28613c422106215a1b151f7b2b4f40af2b69ee5d630bfe723d07c8bba0a56d63"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.16/bitx-0.1.0-alpha.16-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7517849cb094481039c9e5e8d3a59da10bfa9205f3fbf57e4bc3bb4cc1917930"
     end
   end
 
