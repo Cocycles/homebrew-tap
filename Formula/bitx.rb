@@ -2,28 +2,28 @@
 class Bitx < Formula
   desc "Native Bit CLI: software units, their APIs and dependents, in your Git repos"
   homepage "https://github.com/Cocycles/bitx"
-  version "0.1.0-alpha.17"
+  version "0.1.0-alpha.18"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.17/bitx-0.1.0-alpha.17-aarch64-apple-darwin.tar.gz"
-      sha256 "70b06da4579392e2d3908fe7e3605c152edb21ceb0e8c575bcc1fc0f462f2473"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.18/bitx-0.1.0-alpha.18-aarch64-apple-darwin.tar.gz"
+      sha256 "79ca429715ca9b3484d8f412eb180ba77e00256412b6977e58b42906ae17bb4e"
     end
     on_intel do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.17/bitx-0.1.0-alpha.17-x86_64-apple-darwin.tar.gz"
-      sha256 "50354c8ccef25fc6940ce0438c03a91c09cdc6d59da4dfc0d0e760d59710be12"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.18/bitx-0.1.0-alpha.18-x86_64-apple-darwin.tar.gz"
+      sha256 "4ad294bff371ac917839b07259abb4ca813890656fae646918695d763f3fffdd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.17/bitx-0.1.0-alpha.17-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a26cfe4a772df98f07bca9e31aff019149e5e03b7c6b3a8d498c66461fb6800d"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.18/bitx-0.1.0-alpha.18-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "232e38285d8f13a8a9d436163e8afa06222c800b0b278f9758b32e9f2d752f8c"
     end
     on_intel do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.17/bitx-0.1.0-alpha.17-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0ad02e390c5ff17490929656a8871c554c660bff3bdfb3f69c8b63a6da8a9baa"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-alpha.18/bitx-0.1.0-alpha.18-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "add251945192fed29766c8844fe7f453269850fee45075929cfa47014060a7ec"
     end
   end
 
