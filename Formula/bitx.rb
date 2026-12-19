@@ -2,28 +2,28 @@
 class Bitx < Formula
   desc "Native Bit CLI: software units, their APIs and dependents, in your Git repos"
   homepage "https://github.com/Cocycles/bitx"
-  version "0.1.0-beta.2"
+  version "0.1.0-beta.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.2/bitx-0.1.0-beta.2-aarch64-apple-darwin.tar.gz"
-      sha256 "3611abafa304b81f4acf8bd85987ea4e5ea9495706b18cc87e4edf020afaa28b"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.3/bitx-0.1.0-beta.3-aarch64-apple-darwin.tar.gz"
+      sha256 "1e62c9e40a1c792e4df3e8ef9d3714e815388ee27b0050cdcdab7db86c191803"
     end
     on_intel do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.2/bitx-0.1.0-beta.2-x86_64-apple-darwin.tar.gz"
-      sha256 "be8d4dfea5a399f7e1a69740d0c1dfc9b88b2c913bfff279167920085daa6458"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.3/bitx-0.1.0-beta.3-x86_64-apple-darwin.tar.gz"
+      sha256 "8185a24e59ca276644f3e07908b6b6da60436ca800ed47cbe499111fdb056ae3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.2/bitx-0.1.0-beta.2-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8320e19e1a2f37be519d59d7648d0f497e7cdfe955d89e3331d21f500a5d3ef1"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.3/bitx-0.1.0-beta.3-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4a981c84ebf33e797dc56398de1763a545ecd32051301cfc31fd9cdbd68c46b6"
     end
     on_intel do
-      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.2/bitx-0.1.0-beta.2-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1af4ba1a483cdd23fb0996a6bca661aa4400b3f18ac1dd7891d0a4294469790f"
+      url "https://github.com/Cocycles/bitx/releases/download/v0.1.0-beta.3/bitx-0.1.0-beta.3-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "dde36597225cec0a752789ad89e520a082a8b6bd45c32f3ac4259ff702f31de3"
     end
   end
 
